@@ -1,0 +1,4 @@
+basic-pitch
+pygame
+mido
+yt-dlp
