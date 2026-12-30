@@ -1,0 +1,42 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local caches and generated outputs
+cache/
+output/
+outputs/
+build/
+dist/
+*.egg-info/
+
+# Private or downloaded media
+media/
+private/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.mid
+*.midi
+*.csv
+*.flac
+*.ogg
+*.avi

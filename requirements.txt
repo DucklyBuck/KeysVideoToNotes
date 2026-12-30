@@ -1,4 +1,4 @@
-basic-pitch
-pygame
-mido
+basic-pitch[onnx]==0.4.0
+pygame>=2.6,<3
+mido>=1.3,<2
 yt-dlp
